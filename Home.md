@@ -1,4 +1,4 @@
-# RiscV Simulator
+# RISCV Simulator
 **Assembler**  
 <del> OP_IMM </del>  
 <del>OP_LUI</del>  
