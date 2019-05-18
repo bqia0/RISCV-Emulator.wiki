@@ -10,6 +10,7 @@ Memory Label Support for Loads/Stores
 Memory Label Support for Jumps/Branches 
 OP_BR  
 OP_JALR  
+OP_JAL
 Support for comments
 
 
