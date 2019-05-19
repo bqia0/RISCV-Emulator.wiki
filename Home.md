@@ -13,5 +13,6 @@ OP_JALR
 OP_JAL
 Support for comments
 Ensure words vector has enough entries for the operation
+IMPORTANT: Current B-Type immediate encoding is incorrect
 
 
